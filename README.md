@@ -6,7 +6,7 @@
 
 ### 👨‍💻 About Me
 
-- 🚀 Currently working as an **Application Engineer Intern at IDFC FIRST Bank**, orchestrating zero-downtime production environments and building secure, cloud-native IaC pipelines.
+- 🚀 Currently working as an **Application Engineer at IDFC FIRST Bank**, orchestrating zero-downtime production environments and building secure, cloud-native IaC pipelines.
 - 🎓 Computer Science Graduate from **Netaji Subhas University of Technology (NSUT), Delhi** (CVSPK Scholar - Top 3 of the cohort).
 - ⚙️ Deeply passionate about **Distributed Systems Architecture, High-Availability Cloud Infrastructure, and Site Reliability Engineering (SRE)**.
 - 🔬 **Published Researcher (ICAMC 2026 / Springer):** Lead author on edge-deployability, hardware latency profiling via ONNX, and physical energy optimization for production MLOps.
